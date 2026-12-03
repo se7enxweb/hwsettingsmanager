@@ -33,3 +33,5 @@ Please feel to contribute by contacting us or simply sending us a pull request.
 ### Initially brought to you by Holzweg e-commerce Solutions, with love. ###
 
 Gracias!
+
+**Official status:** Officially Approved for Exponential 6.
